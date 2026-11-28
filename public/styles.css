@@ -496,11 +496,7 @@ a.button:hover {
 /* Other projects page */
 
 .page-intro {
-  padding-block: 5.5rem 4.5rem;
-}
-
-.page-intro p {
-  margin-top: 1.5rem;
+  padding-block: 4rem 2rem;
 }
 
 .project-row {
@@ -550,11 +546,7 @@ a.button:hover {
 
 @media (max-width: 40rem) {
   .page-intro {
-    padding-block: 3rem 2.75rem;
-  }
-
-  .page-intro p {
-    margin-top: 1.25rem;
+    padding-block: 2rem 1.25rem;
   }
 
   .project-row {
