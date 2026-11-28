@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Explore Hello Loops, Webpad, and Reading Meadow, three side projects by Jesse Palmer.">
+    <meta name="description" content="Explore Hello Loops, Reading Meadow, and Webpad, three side projects by Jesse Palmer.">
     <link rel="canonical" href="https://jesselpalmer.com/other-projects/">
     <link rel="stylesheet" href="/styles.css">
     <title>Other projects · Jesse Palmer</title>
@@ -22,13 +22,25 @@
     <main class="page-width" id="main" tabindex="-1">
       <div class="page-intro">
         <h1>Other projects</h1>
-        <p class="statement">A few other things I&rsquo;ve built.</p>
       </div>
 
       <section class="project-row" aria-labelledby="hello-loops">
         <div class="section-body">
           <h2 id="hello-loops">Hello Loops</h2>
           <p>I learned BASIC on an Atari 400. Now I make games in BASIC with my daughter.</p>
+          <p>I built Ask Ada to explain a line of BASIC or help a learner figure out why a program stopped.</p>
+          <div class="project-build">
+            <span class="label">Built with</span>
+            <ul class="tech-tags" aria-label="Hello Loops technologies" role="list">
+              <li class="ai-work">LangChain<span class="visually-hidden"> (AI work)</span></li>
+              <li class="ai-work">OpenAI and Claude<span class="visually-hidden"> (AI work)</span></li>
+              <li class="ai-work">LangSmith<span class="visually-hidden"> (AI work)</span></li>
+              <li class="ai-work">Evals<span class="visually-hidden"> (AI work)</span></li>
+              <li>TypeScript</li>
+              <li>React</li>
+              <li>Playwright</li>
+            </ul>
+          </div>
           <div class="project-links">
             <a class="with-mark" href="https://helloloops.com/">Try Hello Loops <span class="external-mark" aria-hidden="true"></span></a>
             <span class="mono-note">helloloops.com</span>
@@ -40,10 +52,51 @@
         </a>
       </section>
 
+      <section class="project-row" aria-labelledby="reading-meadow">
+        <div class="section-body">
+          <h2 id="reading-meadow">Reading Meadow</h2>
+          <p>I built Reading Meadow so my kids could practice their school words a few minutes at a time.</p>
+          <p>During microphone practice, an optional reading helper can take a second look when the app is unsure what it heard. A grown-up still confirms which words a child knows.</p>
+          <div class="project-build">
+            <span class="label">Built with</span>
+            <ul class="tech-tags" aria-label="Reading Meadow technologies" role="list">
+              <li class="ai-work">Claude Opus 5.5<span class="visually-hidden"> (AI work)</span></li>
+              <li class="ai-work">LangChain<span class="visually-hidden"> (AI work)</span></li>
+              <li class="ai-work">LangSmith<span class="visually-hidden"> (AI work)</span></li>
+              <li class="ai-work">Deepgram speech-to-text<span class="visually-hidden"> (AI work)</span></li>
+              <li>Next.js</li>
+              <li>Supabase</li>
+              <li>Installable web app</li>
+            </ul>
+          </div>
+          <div class="project-links">
+            <a class="with-mark" href="https://www.readingmeadow.com/sample">Try the three-word sample <span class="external-mark" aria-hidden="true"></span></a>
+            <span class="mono-note">readingmeadow.com</span>
+          </div>
+        </div>
+        <a href="https://www.readingmeadow.com/sample" aria-label="Open the Reading Meadow sample">
+          <img class="project-shot" src="/img/reading-meadow.jpg" width="1066" height="576" loading="lazy"
+            alt="The word after above five spelling slots, with the a and f tiles in place.">
+        </a>
+      </section>
+
       <section class="project-row" aria-labelledby="webpad">
         <div class="section-body">
           <h2 id="webpad">Webpad</h2>
-          <p>A browser-based notepad for writing, organizing, and sharing notes.</p>
+          <p>I use Webpad every day as a scratchpad. It saves as I type, and I can share a note with a link.</p>
+          <p>I also built an API so an AI agent can create, read, and edit notes.</p>
+          <div class="project-build">
+            <span class="label">Built with</span>
+            <ul class="tech-tags" aria-label="Webpad technologies" role="list">
+              <li class="ai-work">Agent API<span class="visually-hidden"> (AI work)</span></li>
+              <li class="ai-work">llms.txt<span class="visually-hidden"> (AI work)</span></li>
+              <li>Next.js</li>
+              <li>Supabase</li>
+              <li>Yjs</li>
+              <li>Cloudflare Durable Objects</li>
+              <li>Stripe</li>
+            </ul>
+          </div>
           <div class="project-links">
             <a class="with-mark" href="https://webpad.cc/">Open Webpad <span class="external-mark" aria-hidden="true"></span></a>
             <span class="mono-note">webpad.cc</span>
@@ -55,19 +108,173 @@
         </a>
       </section>
 
-      <section class="project-row" aria-labelledby="reading-meadow">
-        <div class="section-body">
-          <h2 id="reading-meadow">Reading Meadow</h2>
-          <p>I built Reading Meadow so my kids could practice their school words a few minutes at a time.</p>
-          <div class="project-links">
-            <a class="with-mark" href="https://readingmeadow.com/">Try Reading Meadow <span class="external-mark" aria-hidden="true"></span></a>
-            <span class="mono-note">readingmeadow.com</span>
+      <section class="technology-guide" id="technologies" aria-labelledby="technology-heading">
+        <header class="split tech-intro">
+          <div>
+            <p class="label">Built with</p>
+            <h2 id="technology-heading">The technology behind these projects</h2>
           </div>
+          <p class="tech-key"><span class="ai-marker" aria-hidden="true"></span>Indigo squares mark the AI work.</p>
+        </header>
+
+        <div class="tech-grid">
+          <section class="tech-group">
+            <h3 class="label ai-work">AI and models</h3>
+            <ul class="tech-entries" role="list">
+              <li>
+                <div class="tech-entry-heading">
+                  <h4>LangChain</h4>
+                  <span class="mono-note">Hello Loops · Reading Meadow</span>
+                </div>
+                <p>Connects Ask Ada to its model providers and sends uncertain readings to Claude in Reading Meadow.</p>
+              </li>
+              <li>
+                <div class="tech-entry-heading">
+                  <h4>Claude</h4>
+                  <span class="mono-note">Reading Meadow · Hello Loops</span>
+                </div>
+                <p>In Reading Meadow, Opus 5.5 can recognize an uncertain reading or suggest a tip for a grown-up. I’ve also evaluated Claude for Ask Ada.</p>
+              </li>
+              <li>
+                <div class="tech-entry-heading">
+                  <h4>OpenAI</h4>
+                  <span class="mono-note">Hello Loops</span>
+                </div>
+                <p>I evaluated GPT-5 mini on questions about BASIC programs using the Responses API with response storage turned off.</p>
+              </li>
+              <li>
+                <div class="tech-entry-heading">
+                  <h4>Structured output</h4>
+                  <span class="mono-note">Hello Loops · Reading Meadow</span>
+                </div>
+                <p>Both apps check model replies against a schema before showing a hint or acting on a result.</p>
+              </li>
+              <li>
+                <div class="tech-entry-heading">
+                  <h4>Speech-to-text</h4>
+                  <span class="mono-note">Reading Meadow</span>
+                </div>
+                <p>Deepgram Nova-3 transcribes a short clip. The app then compares what it heard with accepted readings of the target word.</p>
+              </li>
+            </ul>
+          </section>
+
+          <section class="tech-group">
+            <h3 class="label ai-work">Evals and guardrails</h3>
+            <ul class="tech-entries" role="list">
+              <li>
+                <div class="tech-entry-heading">
+                  <h4>Evals</h4>
+                  <span class="mono-note">Hello Loops</span>
+                </div>
+                <p>I use a fixed set of 38 cases and a scoring rubric to compare how well Ask Ada answers questions about BASIC.</p>
+              </li>
+              <li>
+                <div class="tech-entry-heading">
+                  <h4>LangSmith</h4>
+                  <span class="mono-note">Reading Meadow · Hello Loops</span>
+                </div>
+                <p>Optional traces help me investigate model behavior. Reading Meadow records timing, token counts, and cost estimates without recording the child’s transcript in the trace.</p>
+              </li>
+              <li>
+                <div class="tech-entry-heading">
+                  <h4>Grounding</h4>
+                  <span class="mono-note">Hello Loops</span>
+                </div>
+                <p>Ask Ada uses the BASIC reference for the same interpreter version that runs the learner’s program.</p>
+              </li>
+              <li>
+                <div class="tech-entry-heading">
+                  <h4>Guardrails</h4>
+                  <span class="mono-note">Hello Loops · Reading Meadow</span>
+                </div>
+                <p>Ask Ada limits requests and spending. If Reading Meadow’s helper times out, practice can continue.</p>
+              </li>
+              <li>
+                <div class="tech-entry-heading">
+                  <h4>Children’s privacy</h4>
+                  <span class="mono-note">Reading Meadow</span>
+                </div>
+                <p>The app handles microphone audio in memory. Deepgram receives the clip. When the optional helper runs, Claude receives the target word and transcript.</p>
+              </li>
+            </ul>
+          </section>
+
+          <section class="tech-group">
+            <h3 class="label ai-work">Built for and with agents</h3>
+            <ul class="tech-entries" role="list">
+              <li>
+                <div class="tech-entry-heading">
+                  <h4>Agent API</h4>
+                  <span class="mono-note">Webpad</span>
+                </div>
+                <p>An agent can create and edit public notes or use a scoped access token to work with private notes.</p>
+              </li>
+              <li>
+                <div class="tech-entry-heading">
+                  <h4>llms.txt and Markdown</h4>
+                  <span class="mono-note">Webpad · Hello Loops</span>
+                </div>
+                <p>Both publish a guide for agents. Webpad can also return a note as Markdown.</p>
+              </li>
+              <li>
+                <div class="tech-entry-heading">
+                  <h4>Agent-assisted development</h4>
+                  <span class="mono-note">All three</span>
+                </div>
+                <p>I use Claude Code with written project instructions and implementation plans.</p>
+              </li>
+            </ul>
+          </section>
+
+          <section class="tech-group">
+            <h3 class="label">Product platform</h3>
+            <ul class="tech-entries" role="list">
+              <li>
+                <div class="tech-entry-heading">
+                  <h4>TypeScript, React, and Next.js</h4>
+                  <span class="mono-note">All three</span>
+                </div>
+                <p>All three have React interfaces written in TypeScript. Reading Meadow and Webpad use Next.js.</p>
+              </li>
+              <li>
+                <div class="tech-entry-heading">
+                  <h4>Supabase</h4>
+                  <span class="mono-note">Webpad · Reading Meadow</span>
+                </div>
+                <p>Both apps use Postgres for storage, Supabase Auth for accounts, and versioned migrations for schema changes.</p>
+              </li>
+              <li>
+                <div class="tech-entry-heading">
+                  <h4>Live collaboration</h4>
+                  <span class="mono-note">Webpad</span>
+                </div>
+                <p>I built live editing with Yjs and Cloudflare Durable Objects. It’s behind a feature flag while I test it.</p>
+              </li>
+              <li>
+                <div class="tech-entry-heading">
+                  <h4>Stripe</h4>
+                  <span class="mono-note">Webpad</span>
+                </div>
+                <p>I integrated Stripe for Webpad Plus. Paid checkout is currently disabled.</p>
+              </li>
+              <li>
+                <div class="tech-entry-heading">
+                  <h4>Testing</h4>
+                  <span class="mono-note">All three</span>
+                </div>
+                <p>Vitest checks application behavior and Playwright tests browser flows. Hello Loops also runs axe accessibility checks.</p>
+              </li>
+              <li>
+                <div class="tech-entry-heading">
+                  <h4>PostHog</h4>
+                  <span class="mono-note">All three and this site</span>
+                </div>
+                <p>I use product analytics to see which features people try and where they stop.</p>
+              </li>
+            </ul>
+          </section>
         </div>
-        <a href="https://readingmeadow.com/" aria-label="Visit Reading Meadow">
-          <img class="project-shot" src="/img/reading-meadow.jpg" width="1066" height="576" loading="lazy"
-            alt="The word after above five spelling slots, with the a and f tiles in place.">
-        </a>
       </section>
     </main>
 

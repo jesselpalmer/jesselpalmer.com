@@ -111,6 +111,16 @@ a.quiet:hover {
   transform: none;
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 /* Small monospace labels: section names, "Currently", captions. */
 
 .label {
@@ -304,7 +314,8 @@ a.quiet:hover {
   margin-bottom: 0.75rem;
 }
 
-.section h2 {
+.section h2,
+.tech-intro h2 {
   max-width: 28.75rem;
   font-family: var(--display);
   font-size: clamp(1.5rem, 2.3vw, 1.875rem);
@@ -496,11 +507,7 @@ a.button:hover {
 /* Other projects page */
 
 .page-intro {
-  padding-block: 5.5rem 4.5rem;
-}
-
-.page-intro p {
-  margin-top: 1.5rem;
+  padding-block: 4rem 2rem;
 }
 
 .project-row {
@@ -510,10 +517,6 @@ a.button:hover {
   gap: 1.5rem clamp(2rem, 6vw, 5rem);
   padding-block: 2.5rem 2.75rem;
   border-top: 1px solid var(--rule);
-}
-
-.project-row:last-of-type {
-  border-bottom: 1px solid var(--rule);
 }
 
 .project-row h2 {
@@ -541,6 +544,122 @@ a.button:hover {
   gap: 0 1.25rem;
 }
 
+.project-build {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tech-tags li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem 0.5625rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.25rem;
+  background: #fffdfa;
+  font-family: var(--mono);
+  font-size: 0.8125rem;
+  line-height: 1.125rem;
+}
+
+.ai-work::before,
+.ai-marker {
+  display: inline-block;
+  flex: none;
+  width: 0.4375rem;
+  height: 0.4375rem;
+  background: var(--accent);
+}
+
+.ai-work::before {
+  content: "";
+}
+
+.tech-tags .ai-work::before {
+  width: 0.375rem;
+  height: 0.375rem;
+}
+
+.technology-guide {
+  padding-block: clamp(3.5rem, 7vw, 5.5rem);
+  border-block: 1px solid var(--rule);
+}
+
+.tech-intro {
+  align-items: end;
+}
+
+.tech-intro .label {
+  margin-bottom: 0.75rem;
+}
+
+.tech-intro h2 {
+  font-size: clamp(1.625rem, 2.4vw, 2rem);
+}
+
+.tech-key {
+  max-width: 34rem;
+  color: var(--text);
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.ai-marker {
+  margin-inline-end: 0.375rem;
+  vertical-align: 0.1em;
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(30rem, 100%), 1fr));
+  align-items: start;
+  gap: 3.5rem 5rem;
+  margin-top: 3rem;
+}
+
+.tech-group h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  margin-bottom: 0.5rem;
+  color: var(--ink);
+}
+
+.tech-entries > li {
+  padding-block: 0.875rem 1rem;
+  border-top: 1px solid var(--rule);
+}
+
+.tech-entry-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.125rem 1rem;
+}
+
+.tech-entry-heading h4 {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.tech-entries p {
+  margin-top: 0.25rem;
+  color: var(--text);
+  font-size: 0.9375rem;
+  line-height: 1.55;
+}
+
 .site-footer.plain {
   padding-block: 3.5rem 2.5rem;
   border-top: 0;
@@ -550,11 +669,7 @@ a.button:hover {
 
 @media (max-width: 40rem) {
   .page-intro {
-    padding-block: 3rem 2.75rem;
-  }
-
-  .page-intro p {
-    margin-top: 1.25rem;
+    padding-block: 2rem 1.25rem;
   }
 
   .project-row {
