@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Explore Hello Loops, Reading Meadow, and Webpad, three side projects by Jesse Palmer.">
+    <meta name="description" content="Explore Hello Loops, Reading Meadow, Webpad, and Playcaller, four side projects by Jesse Palmer.">
     <link rel="canonical" href="https://jesselpalmer.com/other-projects/">
     <link rel="stylesheet" href="/styles.css">
     <title>Other projects · Jesse Palmer</title>
@@ -108,6 +108,32 @@
         </a>
       </section>
 
+      <section class="project-row" aria-labelledby="playcaller">
+        <div class="section-body">
+          <h2 id="playcaller">Playcaller</h2>
+          <p>I played football growing up, and I still love the decision before the snap. I built Playcaller so you can read the defense, stick with your call or change it, then replay the down to see what you missed.</p>
+          <p>The AI coach sees the same defensive alignment you do. It can suggest an audible, but the defense’s actual call stays hidden until the replay.</p>
+          <div class="project-build">
+            <span class="label">Built with</span>
+            <ul class="tech-tags" aria-label="Playcaller technologies" role="list">
+              <li class="ai-work">Claude<span class="visually-hidden"> (AI work)</span></li>
+              <li class="ai-work">LangChain<span class="visually-hidden"> (AI work)</span></li>
+              <li class="ai-work">Evals<span class="visually-hidden"> (AI work)</span></li>
+              <li>TypeScript</li>
+              <li>Canvas</li>
+            </ul>
+          </div>
+          <div class="project-links">
+            <a class="with-mark" href="https://www.playcaller.football/#/strategy">Call a play <span class="external-mark" aria-hidden="true"></span></a>
+            <span class="mono-note">playcaller.football</span>
+          </div>
+        </div>
+        <a href="https://www.playcaller.football/#/strategy" aria-label="Call a play in Playcaller’s Strategy mode">
+          <img class="project-shot" src="/img/playcaller.jpg" width="1363" height="936" loading="lazy"
+            alt="Replay paused at the throw, with the receiver’s route in yellow against Cover 3 coverage on an eight-yard gain.">
+        </a>
+      </section>
+
       <section class="technology-guide" id="technologies" aria-labelledby="technology-heading">
         <header class="split tech-intro">
           <div>
@@ -124,16 +150,16 @@
               <li>
                 <div class="tech-entry-heading">
                   <h4>LangChain</h4>
-                  <span class="mono-note">Hello Loops · Reading Meadow</span>
+                  <span class="mono-note">Hello Loops · Reading Meadow · Playcaller</span>
                 </div>
-                <p>Connects Ask Ada to its model providers and sends uncertain readings to Claude in Reading Meadow.</p>
+                <p>Connects Ask Ada to its model providers, sends uncertain readings to Claude in Reading Meadow, and connects Playcaller’s coach to Claude.</p>
               </li>
               <li>
                 <div class="tech-entry-heading">
                   <h4>Claude</h4>
-                  <span class="mono-note">Reading Meadow · Hello Loops</span>
+                  <span class="mono-note">Reading Meadow · Hello Loops · Playcaller</span>
                 </div>
-                <p>In Reading Meadow, Opus 5.5 can recognize an uncertain reading or suggest a tip for a grown-up. I’ve also evaluated Claude for Ask Ada.</p>
+                <p>In Reading Meadow, Opus 5.5 can recognize an uncertain reading or suggest a tip for a grown-up. I’ve also evaluated Claude for Ask Ada. In Playcaller, Claude can suggest changes before the snap.</p>
               </li>
               <li>
                 <div class="tech-entry-heading">
@@ -145,9 +171,9 @@
               <li>
                 <div class="tech-entry-heading">
                   <h4>Structured output</h4>
-                  <span class="mono-note">Hello Loops · Reading Meadow</span>
+                  <span class="mono-note">Hello Loops · Reading Meadow · Playcaller</span>
                 </div>
-                <p>Both apps check model replies against a schema before showing a hint or acting on a result.</p>
+                <p>Hello Loops and Reading Meadow check model replies before showing a hint or acting on a result. Playcaller also checks that each suggested adjustment is legal for the play.</p>
               </li>
               <li>
                 <div class="tech-entry-heading">
@@ -165,14 +191,14 @@
               <li>
                 <div class="tech-entry-heading">
                   <h4>Evals</h4>
-                  <span class="mono-note">Hello Loops</span>
+                  <span class="mono-note">Hello Loops · Playcaller</span>
                 </div>
-                <p>I use a fixed set of 38 cases and a scoring rubric to compare how well Ask Ada answers questions about BASIC.</p>
+                <p>I use a fixed set of 38 cases and a scoring rubric to compare how well Ask Ada answers questions about BASIC. In Playcaller, I run different calls against the same simulated defense to measure how well the recommendations work.</p>
               </li>
               <li>
                 <div class="tech-entry-heading">
                   <h4>LangSmith</h4>
-                  <span class="mono-note">Reading Meadow · Hello Loops</span>
+                  <span class="mono-note">Reading Meadow · Hello Loops · Playcaller</span>
                 </div>
                 <p>Optional traces help me investigate model behavior. Reading Meadow records timing, token counts, and cost estimates without recording the child’s transcript in the trace.</p>
               </li>
@@ -220,7 +246,7 @@
               <li>
                 <div class="tech-entry-heading">
                   <h4>Agent-assisted development</h4>
-                  <span class="mono-note">All three</span>
+                  <span class="mono-note">All four</span>
                 </div>
                 <p>I use Claude Code with written project instructions and implementation plans.</p>
               </li>
@@ -232,10 +258,10 @@
             <ul class="tech-entries" role="list">
               <li>
                 <div class="tech-entry-heading">
-                  <h4>TypeScript, React, and Next.js</h4>
-                  <span class="mono-note">All three</span>
+                  <h4>TypeScript</h4>
+                  <span class="mono-note">All four</span>
                 </div>
-                <p>All three have React interfaces written in TypeScript. Reading Meadow and Webpad use Next.js.</p>
+                <p>All four use TypeScript. Hello Loops uses React. Reading Meadow and Webpad use React with Next.js. Playcaller draws the field and replays with Canvas.</p>
               </li>
               <li>
                 <div class="tech-entry-heading">
@@ -261,14 +287,14 @@
               <li>
                 <div class="tech-entry-heading">
                   <h4>Testing</h4>
-                  <span class="mono-note">All three</span>
+                  <span class="mono-note">All four</span>
                 </div>
                 <p>Vitest checks application behavior and Playwright tests browser flows. Hello Loops also runs axe accessibility checks.</p>
               </li>
               <li>
                 <div class="tech-entry-heading">
                   <h4>PostHog</h4>
-                  <span class="mono-note">All three and this site</span>
+                  <span class="mono-note">Hello Loops · Reading Meadow · Webpad · This site</span>
                 </div>
                 <p>I use product analytics to see which features people try and where they stop.</p>
               </li>
