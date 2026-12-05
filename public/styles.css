@@ -468,8 +468,9 @@ a.button:hover {
   font-weight: 500;
 }
 
-/* About: learning and credentials (secondary to the paragraphs above) */
+/* About: open source, learning and credentials */
 
+.open-source,
 .credentials {
   display: flex;
   flex-direction: column;
@@ -479,6 +480,7 @@ a.button:hover {
   border-top: 1px solid var(--rule);
 }
 
+.section-body .open-source p,
 .section-body .credentials p {
   font-size: 0.9375rem;
   line-height: 1.7;
