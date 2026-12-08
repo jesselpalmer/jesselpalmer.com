@@ -3,7 +3,7 @@
   "version": "2.0.0",
   "private": true,
   "devDependencies": {
-    "firebase-tools": "^6.9.2",
+    "firebase-tools": "^15.38.1",
     "serve": "^11.0.0"
   },
   "scripts": {
