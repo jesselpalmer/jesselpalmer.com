@@ -121,7 +121,7 @@ a.quiet:hover {
   white-space: nowrap;
 }
 
-/* Small monospace labels: section names, "Currently", captions. */
+/* Small monospace labels: section names, specialties, captions. */
 
 .label {
   color: var(--muted);
@@ -246,21 +246,28 @@ a.quiet:hover {
 /* Introduction */
 
 .intro {
-  align-items: end;
+  align-items: start;
   padding-block: clamp(2.25rem, 5vw, 4rem) clamp(2.25rem, 4.5vw, 3.5rem);
 }
 
 .specialty {
   display: flex;
-  align-items: center;
+  align-items: baseline;
   gap: 0.625rem;
+  letter-spacing: 0.04em;
 }
 
 .specialty::before {
+  flex: none;
   width: 0.4375rem;
   height: 0.4375rem;
   background: var(--accent);
   content: "";
+}
+
+.specialty span span {
+  display: inline-block;
+  max-width: 100%;
 }
 
 .intro h1 {
@@ -291,16 +298,8 @@ a.quiet:hover {
   text-wrap: balance;
 }
 
-.currently {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.125rem 0.75rem;
+.intro-detail {
   color: var(--text);
-}
-
-.currently .label {
-  line-height: inherit;
 }
 
 /* Sections */
