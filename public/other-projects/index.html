@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Explore Hello Loops, Reading Meadow, Webpad, and Playcaller, four side projects by Jesse Palmer.">
+    <meta name="description" content="Jesse Palmer’s side projects include Hello Loops, Reading Meadow, Webpad, Playcaller, and Bayline.">
     <link rel="canonical" href="https://jesselpalmer.com/other-projects/">
     <link rel="stylesheet" href="/styles.css">
     <title>Other projects · Jesse Palmer</title>
@@ -134,6 +134,30 @@
         </a>
       </section>
 
+      <section class="project-row" aria-labelledby="bayline">
+        <div class="section-body">
+          <h2 id="bayline">Bayline</h2>
+          <p>I live in Alameda and love the Bay Area’s public transit. So I built a 3D simulator where you can ride the Woodstock water shuttle, explore the Bay, and imagine what high-speed rail might look like here.</p>
+          <div class="project-build">
+            <span class="label">Built with</span>
+            <ul class="tech-tags" aria-label="Bayline technologies" role="list">
+              <li>JavaScript</li>
+              <li>Three.js</li>
+              <li>WebGL</li>
+              <li>WebAssembly</li>
+            </ul>
+          </div>
+          <div class="project-links">
+            <a class="with-mark" href="https://baylinesim.com/">Explore Bayline <span class="external-mark" aria-hidden="true"></span></a>
+            <span class="mono-note">baylinesim.com</span>
+          </div>
+        </div>
+        <a href="https://baylinesim.com/" aria-label="Visit Bayline">
+          <img class="project-shot" src="/img/bayline.webp" width="1104" height="621" loading="lazy"
+            alt="The yellow Woodstock water shuttle approaching Jack London Square in Oakland from Alameda.">
+        </a>
+      </section>
+
       <section class="technology-guide" id="technologies" aria-labelledby="technology-heading">
         <header class="split tech-intro">
           <div>
@@ -246,7 +270,7 @@
               <li>
                 <div class="tech-entry-heading">
                   <h4>Agent-assisted development</h4>
-                  <span class="mono-note">All four</span>
+                  <span class="mono-note">Hello Loops · Reading Meadow · Webpad · Playcaller</span>
                 </div>
                 <p>I use Claude Code with written project instructions and implementation plans.</p>
               </li>
@@ -259,9 +283,16 @@
               <li>
                 <div class="tech-entry-heading">
                   <h4>TypeScript</h4>
-                  <span class="mono-note">All four</span>
+                  <span class="mono-note">Hello Loops · Reading Meadow · Webpad · Playcaller</span>
                 </div>
-                <p>All four use TypeScript. Hello Loops uses React. Reading Meadow and Webpad use React with Next.js. Playcaller draws the field and replays with Canvas.</p>
+                <p>Hello Loops uses React. Reading Meadow and Webpad use React with Next.js. Playcaller draws the field and replays with Canvas.</p>
+              </li>
+              <li>
+                <div class="tech-entry-heading">
+                  <h4>3D rendering</h4>
+                  <span class="mono-note">Bayline</span>
+                </div>
+                <p>Bayline uses Three.js and WebGL to draw the Bay Area in the browser. When WebGL is unavailable, a WebAssembly renderer draws the same scene with the same camera and lighting.</p>
               </li>
               <li>
                 <div class="tech-entry-heading">
@@ -287,7 +318,7 @@
               <li>
                 <div class="tech-entry-heading">
                   <h4>Testing</h4>
-                  <span class="mono-note">All four</span>
+                  <span class="mono-note">Hello Loops · Reading Meadow · Webpad · Playcaller</span>
                 </div>
                 <p>Vitest checks application behavior and Playwright tests browser flows. Hello Loops also runs axe accessibility checks.</p>
               </li>
