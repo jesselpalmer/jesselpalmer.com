@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="How a test for Codepail’s installer missed a skipped agent, and the small change that caught it.">
+    <link rel="canonical" href="https://jesselpalmer.com/writing/what-100-percent-test-coverage-didnt-tell-me/">
+    <link rel="stylesheet" href="/styles.css">
+    <title>What 100% test coverage didn’t tell me · Jesse Palmer</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header page-width">
+      <a class="site-name quiet" href="/">jesselpalmer.com</a>
+      <a class="back quiet" href="/">
+        <svg class="arrow" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7H2M6 3 2 7l4 4"/></svg>
+        Home
+      </a>
+    </header>
+
+    <main class="page-width" id="main" tabindex="-1">
+      <article class="article">
+        <p class="label">Testing with Codepail</p>
+        <h1>What 100% test coverage didn’t tell me</h1>
+        <p>There’s an option in the <a href="https://codepail.dev/">Codepail</a> installer called <code>--agent all</code>. If you ask it to install a skill for every supported agent, you’d expect it to show up in Claude Code, too.</p>
+        <p>Would my tests catch it if the installer quietly skipped Claude Code?</p>
+        <p>They wouldn’t. The interesting part is that I already had a test for that option.</p>
+
+        <h2>How the test missed it</h2>
+        <p>Codepail is a collection of skills for coding agents. One of those skills, <code>coverage</code>, helps me look for things I could break without failing a test. I tried it on Codepail’s own installer.</p>
+        <p>The tests exercised all 229 statements and all 100 branches in <code>install.py</code>. The agent then made 646 small, deliberate changes, one at a time, in disposable copies of the code and ran the tests against each one. That’s a technique called mutation testing.</p>
+        <p>In one copy, the agent changed the meaning of <code>all</code> to leave out Claude Code. The tests still passed. On a fresh setup, the changed installer reported success, but it never linked the skill for Claude Code.</p>
+        <p>Here’s the order of operations in the existing test, simplified.</p>
+        <pre><code>Install for Claude Code.
+Install for all agents.
+Check that Antigravity got the skill.</code></pre>
+        <p>By the time the test asked for all agents, Claude Code already had the skill. Even adding a check for Claude Code at the end could have given me a false sense of security.</p>
+
+        <h2>Start with an empty folder</h2>
+        <p>The agent tried a separate test in a fresh temporary home directory. It ran just one install command.</p>
+        <pre><code>python3 install.py --agent all panel</code></pre>
+        <p>Then it checked that both Claude Code and Antigravity had a link to the <code>panel</code> skill. That test passed against the original installer and failed against the altered copy.</p>
+        <p>That last comparison is the part I care about. If an agent suggests a new test, I want it to show me a change that breaks the behavior I care about, and then show me the test catching it.</p>
+        <p>In this case, the most useful question was simple. What was already in the folder before the test started?</p>
+
+        <p class="sources">You can <a href="https://github.com/jesselpalmer/codepail/blob/13e453c855f0ba92ad93eb9ab3998a48b780137c/website/src/data/demos/coverage-installer/report.md#L38-L44">read the audit</a> or <a href="https://github.com/jesselpalmer/codepail/blob/73644a036d93d6b925a093911a7bc59787d0fe13/tests/test_install.py#L492-L502">look at the original test</a>. The audit ran on Linux. The changes and the extra test stayed in temporary copies.</p>
+      </article>
+    </main>
+
+    <footer class="site-footer page-width">
+      <a class="with-mark quiet" href="/other-projects/">Selected projects
+        <svg class="arrow" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4"/></svg>
+      </a>
+      <span class="mono-note">Jesse Palmer</span>
+    </footer>
+
+    <script>
+      var sc_project = 510495;
+      var sc_invisible = 1;
+      var sc_security = "";
+    </script>
+    <script async src="https://secure.statcounter.com/counter/counter.js"></script>
+    <noscript>
+      <img src="https://c.statcounter.com/510495/0//1/" alt="" width="1" height="1">
+    </noscript>
+  </body>
+</html>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="366" viewBox="0 0 600 366" role="img" aria-labelledby="title desc">
+  <title id="title">Codepail’s 17 skills</title>
+  <desc id="desc">An exploded view of the five tiers of a lunch pail. Each dot represents one skill.</desc>
+  <style>
+    text { fill:#2a1c18; stroke:none; font:15px monospace }
+    .number { fill:#6b2b20; text-anchor:middle; font-size:13px }
+    .job { fill:#6b2b20; font:700 14px Arial, sans-serif; letter-spacing:1.8px }
+    @media (max-width:480px) {
+      .skills { display:none }
+      .job { font-size:24px; transform:translateY(17px) }
+      .number { font-size:17px }
+    }
+  </style>
+  <rect width="600" height="366" fill="#fbf7ee"/>
+  <g fill="none" stroke="#6b2b20" stroke-width="2" stroke-linejoin="round">
+    <path d="M48 88V78Q48 30 98 30H166Q216 30 216 78V88"/>
+    <rect x="104" y="19" width="56" height="22" rx="11" fill="#e05a2b" stroke="none"/>
+    <path d="M63 87Q65 54 104 54H160Q199 54 201 87Z" fill="#fffdf7"/>
+    <g transform="translate(0 118)">
+      <path d="M52 -19H212Q215 -19 214 -15L211 11Q210 19 202 19H62Q54 19 53 11L50 -15Q49 -19 52 -19Z" fill="#fffdf7"/>
+      <circle cx="76" r="6" fill="#6b2b20"/>
+      <circle cx="104" r="6" fill="#6b2b20"/>
+      <circle cx="132" r="6" fill="#6b2b20"/>
+      <circle cx="160" r="6" fill="#6b2b20"/>
+      <circle cx="188" r="6" fill="#6b2b20"/>
+      <path d="M219 0H251" stroke-width="1.2"/>
+      <circle cx="264" r="13" stroke-width="1.5"/>
+      <text x="264" y="5" class="number">1</text>
+      <text x="299" y="-12" class="job">DECIDE</text>
+      <text x="299" y="5" class="skills">triage reconcile backlog</text>
+      <text x="299" y="21" class="skills">design ready</text>
+    </g>
+    <g transform="translate(0 170)">
+      <path d="M56 -19H208Q211 -19 210 -15L207 11Q206 19 198 19H66Q58 19 57 11L54 -15Q53 -19 56 -19Z" fill="#fffdf7"/>
+      <circle cx="90" r="6" fill="#6b2b20"/>
+      <circle cx="118" r="6" fill="#6b2b20"/>
+      <circle cx="146" r="6" fill="#6b2b20"/>
+      <circle cx="174" r="6" fill="#6b2b20"/>
+      <path d="M215 0H251" stroke-width="1.2"/>
+      <circle cx="264" r="13" stroke-width="1.5"/>
+      <text x="264" y="5" class="number">2</text>
+      <text x="299" y="-12" class="job">BUILD</text>
+      <text x="299" y="5" class="skills">start-task deliver</text>
+      <text x="299" y="21" class="skills">coordinate do-the-things</text>
+    </g>
+    <g transform="translate(0 222)">
+      <path d="M60 -19H204Q207 -19 206 -15L203 11Q202 19 194 19H70Q62 19 61 11L58 -15Q57 -19 60 -19Z" fill="#fffdf7"/>
+      <circle cx="104" r="6" fill="#6b2b20"/>
+      <circle cx="132" r="6" fill="#6b2b20"/>
+      <circle cx="160" r="6" fill="#6b2b20"/>
+      <path d="M211 0H251" stroke-width="1.2"/>
+      <circle cx="264" r="13" stroke-width="1.5"/>
+      <text x="264" y="5" class="number">3</text>
+      <text x="299" y="-6" class="job">CHECK</text>
+      <text x="299" y="15" class="skills">panel  coverage  ci</text>
+    </g>
+    <g transform="translate(0 274)">
+      <path d="M64 -19H200Q203 -19 202 -15L199 11Q198 19 190 19H74Q66 19 65 11L62 -15Q61 -19 64 -19Z" fill="#fffdf7"/>
+      <circle cx="118" r="6" fill="#6b2b20"/>
+      <circle cx="146" r="6" fill="#6b2b20"/>
+      <path d="M207 0H251" stroke-width="1.2"/>
+      <circle cx="264" r="13" stroke-width="1.5"/>
+      <text x="264" y="5" class="number">4</text>
+      <text x="299" y="-6" class="job">SHIP</text>
+      <text x="299" y="15" class="skills">deps  release</text>
+    </g>
+    <g transform="translate(0 326)">
+      <path d="M68 -19H196Q199 -19 198 -15L195 11Q194 19 186 19H78Q70 19 69 11L66 -15Q65 -19 68 -19Z" fill="#fffdf7"/>
+      <circle cx="104" r="6" fill="#6b2b20"/>
+      <circle cx="132" r="6" fill="#6b2b20"/>
+      <circle cx="160" r="6" fill="#6b2b20"/>
+      <path d="M203 0H251" stroke-width="1.2"/>
+      <circle cx="264" r="13" stroke-width="1.5"/>
+      <text x="264" y="5" class="number">5</text>
+      <text x="299" y="-6" class="job">TIDY</text>
+      <text x="299" y="15" class="skills">wrap  prune  retro</text>
+    </g>
+  </g>
+</svg>
